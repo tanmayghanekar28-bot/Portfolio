@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tanmay Ghanekar — Laptop Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2f20'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='38' fill='%23cfeee0'%3ET%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Tanmay Ghanekar — B.Tech IT Student & Builder from Pune. Interactive laptop portfolio featuring ASVAT, Manobhav & Akashwani Predictor, and Smart Water Meter & Billing System.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat+Brush&family=Inter+Tight:wght@400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ================= STUDIO BACKDROP ================= -->
+  <div class="stage" id="stage" aria-hidden="true">
+    <img class="backdrop-layer bg-hero" id="bgHero" src="images/studio-bg.webp" alt="">
+    <img class="backdrop-layer bg-case" id="bgCase" src="images/case-bg.webp" alt="">
+    <div class="studio-vignette"></div>
+    <div class="studio-grain"></div>
+  </div>
+  <div class="scene-wipe" id="sceneWipe" aria-hidden="true"></div>
+
+  <!-- ================= HERO SCENE ================= -->
+  <main class="hero-scene" id="heroScene" aria-label="Hero introduction">
+    <div class="hero-inner" id="heroInner">
+      <!-- Giant Wordmark behind portrait -->
+      <svg class="hero-wm pre" id="wm" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="wmg" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+            <stop offset="0.52" stop-color="#f1f7f4" stop-opacity="0.92"/>
+            <stop offset="1" stop-color="#cfe8dc" stop-opacity="0.32"/>
+          </linearGradient>
+        </defs>
+        <text x="12" y="232" textLength="1416" lengthAdjust="spacingAndGlyphs" fill="url(#wmg)">TANMAY</text>
+      </svg>
+
+      <!-- Cartoon Portrait Cutout -->
+      <div class="portrait-wrap" id="portraitWrap">
+        <div class="portrait-shadow"></div>
+        <img class="hero-portrait pre" id="portrait" src="images/tanmay-portrait.webp" alt="Illustrated portrait of Tanmay Ghanekar">
+      </div>
+
+      <!-- Handwritten Script Accent -->
+      <div class="hero-script pre" id="script">code &amp; AI<br>craft</div>
+
+      <!-- Compact Intro Copy + Direct Dive Button -->
+      <div class="hero-subline pre" id="subline">
+        <div class="role-line">B.Tech IT &middot; Pune, IN</div>
+        <p>Building AI automation, NLP feedback systems, and real-time IoT web apps with clean engineering craft.</p>
+        <button class="hero-cta" id="heroCta" type="button">
+          Open Laptop Showcase
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+
+      <!-- Hanging Lanyard ID Card -->
+      <div class="badge pre" id="badge">
+        <div class="badge-swing" id="badgeSwing">
+          <svg class="lanyard-svg" viewBox="0 0 274 222" aria-hidden="true">
+            <defs>
+              <linearGradient id="strapL" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#0d1210"/>
+                <stop offset="50%" stop-color="#222a27"/>
+                <stop offset="100%" stop-color="#0f1513"/>
+              </linearGradient>
+              <linearGradient id="metalGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#eef2f0"/>
+                <stop offset="45%" stop-color="#9ca6a2"/>
+                <stop offset="100%" stop-color="#5c6561"/>
+              </linearGradient>
+            </defs>
+            <!-- V-shaped woven nylon lanyard straps -->
+            <path d="M74 -30 L124 176 L146 176 L102 -30 Z" fill="url(#strapL)"/>
+            <path d="M200 -30 L150 176 L128 176 L172 -30 Z" fill="url(#strapL)"/>
+            <!-- Subtle diagonal weave highlight -->
+            <path d="M88 -24 L132 168" stroke="rgba(207,238,224,0.18)" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path d="M186 -24 L142 168" stroke="rgba(207,238,224,0.18)" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <!-- Brushed aluminum swivel clasp -->
+            <rect x="119" y="168" width="36" height="16" rx="4" fill="url(#metalGrad)" stroke="#3e4643" stroke-width="1"/>
+            <circle cx="137" cy="190" r="6.5" fill="none" stroke="url(#metalGrad)" stroke-width="3.5"/>
+            <rect x="129" y="196" width="16" height="28" rx="4" fill="url(#metalGrad)" stroke="#3e4643" stroke-width="1"/>
+          </svg>
+          <div class="badge-card" id="badgeCard" role="button" tabindex="0" title="Drag to swing · Click to open profile" aria-label="Open Tanmay Ghanekar profile">
+            <div class="badge-slot"></div>
+            <div class="badge-head">
+              <h4>BUILD<br>CARD</h4>
+              <span class="badge-yr">2027</span>
+            </div>
+            <div class="badge-role">INTERNSHIP TRAINEE // IT &amp; AI</div>
+            <div class="badge-photo">
+              <img src="images/tanmay-avatar.webp" alt="Tanmay Ghanekar avatar" draggable="false">
+            </div>
+            <div class="badge-row"><span>NAME</span><b>TANMAY. GHANEKAR</b></div>
+            <div class="badge-row"><span>BASE</span><b>PUNE, MAHARASHTRA</b></div>
+            <div class="badge-row"><span>AWARD</span><b>SIH '25 FINALIST</b></div>
+            <div class="badge-row badge-row-email"><span>EMAIL</span><b>TANMAYGHANEKAR28@GMAIL.COM</b></div>
+            <div class="badge-foot">
+              <span>PASS #TG-027</span>
+              <div class="badge-barcode" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ================= VIEWPORT-PINNED TOP NAV ================= -->
+  <header class="ui" id="ui">
+    <div class="nav-group nav-left">
+      <button class="tag pre" id="navProfile" type="button">profile</button>
+      <button class="tag pre" id="navWork" type="button">projects</button>
+      <button class="tag pre" id="navPaper" type="button">paper</button>
+    </div>
+    <button class="logo" id="logoBtn" type="button" title="Back to Hero">Tanmay Ghanekar</button>
+    <div class="nav-group nav-right">
+      <button class="tag pre" id="navCerts" type="button">certs</button>
+      <button class="tag pre" id="navResume" type="button">resume</button>
+      <button class="tag pre" id="navContact" type="button">contact</button>
+    </div>
+    <button class="hint pre" id="hintBtn" type="button"><i></i>scroll into the laptop</button>
+  </header>
+
+  <!-- ================= LAPTOP CASE STAGE ================= -->
+  <section class="laptop-stage" id="laptopStage" aria-label="Interactive laptop project showcase">
+    <div class="laptop-rig" id="laptopRig">
+      <div class="laptop-lid">
+        <div class="laptop-lid-front">
+          <div class="laptop-cam" aria-hidden="true"></div>
+          <div class="laptop-screen" id="laptopScreen">
+          <!-- CASE 01: ASVAT -->
+          <article class="app-slide active" id="slide-0" aria-label="ASVAT project demo">
+            <div class="win-bar">
+              <div class="win-dots"><i class="d-r"></i><i class="d-y"></i><i class="d-g"></i></div>
+              <div class="win-url">asvat.app/workspace</div>
+              <div class="win-badge">IJPREMS 2024</div>
+            </div>
+            <div class="win-body">
+              <div class="asvat-body">
+                <div class="asvat-top">
+                  <div class="asvat-brand">
+                    <strong>ASVAT</strong>
+                    <span>Automated Customer Service Automation</span>
+                  </div>
+                  <div class="asvat-stats">
+                    <div class="asvat-stat"><b id="asvatResolved">2</b><small>Resolved</small></div>
+                    <div class="asvat-stat"><b>AI</b><small>Routing</small></div>
+                    <div class="asvat-stat"><b>Live</b><small>Showcase</small></div>
+                  </div>
+                </div>
+
+                <!-- Interactive Chat -->
+                <div class="asvat-panel">
+                  <div class="panel-hd">
+                    <span>Customer Inbox</span>
+                    <span>Auto-Assist</span>
+                  </div>
+                  <div class="ticket-pills" id="asvatPills">
+                    <button class="t-pill active" data-t="0" type="button">Order #412</button>
+                    <button class="t-pill" data-t="1" type="button">Specs</button>
+                    <button class="t-pill" data-t="2" type="button">Returns</button>
+                  </div>
+                  <div class="chat-feed" id="chatFeed"></div>
+                  <button class="chat-trigger" id="asvatReplyBtn" type="button">Run AI Auto-Reply →</button>
+                </div>
+
+                <!-- Task Automation + Publication -->
+                <div class="asvat-panel">
+                  <div class="panel-hd">
+                    <span>Task Queue</span>
+                    <span>Click to toggle</span>
+                  </div>
+                  <div class="task-list" id="asvatTasks">
+                    <button class="task-item done" type="button"><span>Auto-reply pricing inquiry</span><span class="status-dot">Done</span></button>
+                    <button class="task-item done" type="button"><span>Attach product showcase card</span><span class="status-dot">Done</span></button>
+                    <button class="task-item" type="button"><span>Schedule follow-up callback</span><span class="status-dot">Queued</span></button>
+                    <button class="task-item" type="button"><span>Route warranty request</span><span class="status-dot">Queued</span></button>
+                  </div>
+                  <div class="pub-strip">
+                    <span>Published in <b>IJPREMS</b> &middot; Oct 2024</span>
+                    <a href="https://www.ijprems.com/uploadedfiles/paper/issue_10_october_2024/36464/final/fin_ijprems1730035201.pdf" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 02: MANOBHAV & AKASHWANI PREDICTOR -->
+          <article class="app-slide" id="slide-1" aria-label="Manobhav and Akashwani Predictor demo">
+            <div class="win-bar">
+              <div class="win-dots"><i class="d-r"></i><i class="d-y"></i><i class="d-g"></i></div>
+              <div class="win-url">manobhav.ai/sentiment</div>
+              <div class="win-badge">NLP Demo</div>
+            </div>
+            <div class="win-body">
+              <div class="nlp-body">
+                <div class="nlp-head">
+                  <h3>Manobhav &amp; Akashwani Predictor</h3>
+                  <span>Interactive Sentiment Analyzer</span>
+                </div>
+
+                <div class="nlp-input-box">
+                  <div class="nlp-input-row">
+                    <input id="nlpInput" type="text" value="The platform is fast, clean, and super helpful for our team!" aria-label="Feedback text to analyze">
+                    <button id="nlpAnalyzeBtn" type="button">Predict</button>
+                  </div>
+                  <div class="nlp-samples">
+                    <button class="nlp-sample" data-s="The platform is fast, clean, and super helpful for our team!" type="button">Positive review</button>
+                    <button class="nlp-sample" data-s="Service was delayed and the checkout kept failing loudly." type="button">Negative issue</button>
+                    <button class="nlp-sample" data-s="The update works fine overall with standard features." type="button">Neutral note</button>
+                    <button class="nlp-sample" data-s="Not bad at all, actually really impressed with the response!" type="button">Negation test</button>
+                  </div>
+                </div>
+
+                <div class="nlp-grid">
+                  <div class="nlp-verdict">
+                    <div>
+                      <div class="verdict-label">Predicted Sentiment</div>
+                      <div class="verdict-main" id="nlpVerdict">POSITIVE</div>
+                      <div class="verdict-conf" id="nlpConf">Confidence: 91%</div>
+                    </div>
+                    <div class="token-group">
+                      <div class="verdict-label">Key Tokens</div>
+                      <div class="token-cloud" id="nlpTokens"></div>
+                    </div>
+                  </div>
+                  <div class="nlp-bars">
+                    <div class="bar-row">
+                      <div class="bar-top"><span>Positive</span><span id="pVal">84%</span></div>
+                      <div class="bar-track"><div class="bar-fill pos" id="pBar" style="width:84%"></div></div>
+                    </div>
+                    <div class="bar-row">
+                      <div class="bar-top"><span>Neutral</span><span id="uVal">12%</span></div>
+                      <div class="bar-track"><div class="bar-fill neu" id="uBar" style="width:12%"></div></div>
+                    </div>
+                    <div class="bar-row">
+                      <div class="bar-top"><span>Negative</span><span id="nVal">4%</span></div>
+                      <div class="bar-track"><div class="bar-fill neg" id="nBar" style="width:4%"></div></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- CASE 03: SMART WATER METER & BILLING -->
+          <article class="app-slide" id="slide-2" aria-label="Smart Water Meter and Billing System demo">
+            <div class="win-bar">
+              <div class="win-dots"><i class="d-r"></i><i class="d-y"></i><i class="d-g"></i></div>
+              <div class="win-url">smartwater.iot/dashboard</div>
+              <div class="win-badge">IoT Telemetry</div>
+            </div>
+            <div class="win-body">
+              <div class="iot-body">
+                <div class="iot-top">
+                  <h3>Smart Water Meter &amp; Billing System</h3>
+                  <div class="iot-controls">
+                    <button class="iot-btn active" data-mode="normal" type="button">Normal</button>
+                    <button class="iot-btn warn" data-mode="leak" type="button">Simulate Leak</button>
+                    <button class="iot-btn" data-mode="pause" type="button">Valve Off</button>
+                  </div>
+                </div>
+
+                <div class="iot-main">
+                  <div class="iot-metrics">
+                    <div class="iot-m"><small>Flow Rate</small><strong id="iotFlow">4.8 L/m</strong></div>
+                    <div class="iot-m"><small>Total Used</small><strong id="iotTotal">184.2 L</strong></div>
+                    <div class="iot-m"><small>Est. Charge</small><strong id="iotCost">₹46.05</strong></div>
+                  </div>
+                  <div class="iot-chart-wrap">
+                    <canvas id="waterCanvas"></canvas>
+                  </div>
+                  <div class="iot-status" id="iotStatus">
+                    <span>● Sensor active &middot; Flow steady</span>
+                    <span>Node #WM-01</span>
+                  </div>
+                </div>
+
+                <div class="iot-bill">
+                  <div>
+                    <div class="bill-hd">
+                      <strong>DIGITAL BILL PREVIEW</strong>
+                      <small>Automated IoT Meter Invoice</small>
+                    </div>
+                    <div class="bill-rows">
+                      <div class="bill-r"><span>Meter ID</span><b>#WM-2026-01</b></div>
+                      <div class="bill-r"><span>Consumption</span><b id="billLiters">184.2 L</b></div>
+                      <div class="bill-r"><span>Tariff Rate</span><b>₹0.25 / L</b></div>
+                      <div class="bill-r"><span>Status</span><b id="billState">Live Sync</b></div>
+                      <div class="bill-r total"><span>Amount Due</span><span id="billTotal">₹46.05</span></div>
+                    </div>
+                  </div>
+                  <div>
+                    <button class="bill-cta" id="genBillBtn" type="button">Generate Digital Bill</button>
+                    <div class="bill-msg" id="billMsg"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="screen-glare" aria-hidden="true"></div>
+          <div class="screen-flash" id="screenFlash" aria-hidden="true"></div>
+          <div class="screen-power" id="screenPower" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="laptop-lid-back" aria-hidden="true">
+          <div class="lid-back-sheen"></div>
+          <div class="lid-back-logo"><span>TG</span></div>
+        </div>
+      </div>
+      <div class="laptop-hinge" aria-hidden="true"></div>
+      <div class="laptop-base" aria-hidden="true">
+        <div class="laptop-deck-glow" aria-hidden="true"></div>
+      </div>
+      <div class="laptop-ground-shadow" aria-hidden="true"></div>
+    </div>
+
+    <!-- Bottom-center Quick Case Switcher -->
+    <div class="case-tabs" id="caseTabs" role="tablist" aria-label="Select project case">
+      <button class="case-tab active" data-case="0" role="tab" type="button">01 ASVAT</button>
+      <button class="case-tab" data-case="1" role="tab" type="button">02 MANOBHAV</button>
+      <button class="case-tab" data-case="2" role="tab" type="button">03 WATER METER</button>
+    </div>
+  </section>
+
+  <!-- ================= CASE SIDE UI ================= -->
+  <div class="case-ui" id="caseUI">
+    <div class="ticket" id="ticket">
+      <span class="hole h1"></span><span class="hole h2"></span><span class="hole h3"></span><span class="hole h4"></span>
+      <h2 id="tTitle">ASVAT</h2>
+      <div class="rows">
+        <div id="tR1">AI AUTOMATION</div>
+        <div id="tR2">PUBLISHED IJPREMS</div>
+        <div id="tR3">2024</div>
+      </div>
+    </div>
+
+    <div class="desc" id="desc">
+      <div class="k" id="dKey">// asvat platform</div>
+      <p id="dText">— AI-powered customer service platform integrating communication, task management, and product showcasing into a single system.</p>
+      <a class="desc-action" id="dAction" href="https://www.ijprems.com/uploadedfiles/paper/issue_10_october_2024/36464/final/fin_ijprems1730035201.pdf" target="_blank" rel="noopener noreferrer">Read Paper PDF ↗</a>
+      <div class="num" id="dNum">01 / 03</div>
+    </div>
+
+    <button class="nav-case prev dim" id="prevBtn" type="button" aria-label="Previous project">
+      <span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+      <span>previous<br>case</span>
+    </button>
+    <button class="nav-case next" id="nextBtn" type="button" aria-label="Next project">
+      <span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <span>next<br>case</span>
+    </button>
+  </div>
+
+  <!-- ================= RESEARCH PAPER LAPTOP STAGE ================= -->
+  <section class="paper-stage" id="paperStage" aria-label="Published research paper in laptop">
+    <div class="laptop-rig paper-rig" id="paperRig">
+      <div class="laptop-lid">
+        <div class="laptop-lid-front">
+          <div class="laptop-cam" aria-hidden="true"></div>
+          <div class="laptop-screen paper-screen">
+            <div class="win-bar paper-toolbar">
+              <div class="win-dots"><i class="d-r"></i><i class="d-y"></i><i class="d-g"></i></div>
+              <div class="win-url">ijprems.com/paper/asvat-2024.pdf</div>
+              <div class="paper-tools">
+                <button class="pt-btn" id="paperPrevPage" type="button" aria-label="Previous paper page">‹</button>
+                <span class="pt-count" id="paperPageCount">1 / 3</span>
+                <button class="pt-btn" id="paperNextPage" type="button" aria-label="Next paper page">›</button>
+                <button class="pt-btn" id="paperZoomBtn" type="button" aria-label="Toggle zoom">Zoom</button>
+                <button class="pt-btn" id="paperFullBtn" type="button" aria-label="Open paper fullscreen">⤢</button>
+              </div>
+            </div>
+            <div class="paper-scroll" id="paperScroll">
+              <img class="paper-img" id="paperPageImg" src="images/paper-page-1.webp" alt="ASVAT Research Paper Page 1 — Title, Abstract, and Introduction">
+            </div>
+            <div class="screen-glare" aria-hidden="true"></div>
+            <div class="screen-power" id="paperScreenPower" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="laptop-lid-back" aria-hidden="true">
+          <div class="lid-back-sheen"></div>
+          <div class="lid-back-logo"><span>TG</span></div>
+        </div>
+      </div>
+      <div class="laptop-hinge" aria-hidden="true"></div>
+      <div class="laptop-base" aria-hidden="true">
+        <div class="laptop-deck-glow" aria-hidden="true"></div>
+      </div>
+      <div class="laptop-ground-shadow" aria-hidden="true"></div>
+    </div>
+
+    <div class="case-tabs paper-tabs" role="tablist" aria-label="Select research paper page">
+      <button class="case-tab paper-tab active" data-page="0" role="tab" type="button">P1 ABSTRACT</button>
+      <button class="case-tab paper-tab" data-page="1" role="tab" type="button">P2 LITERATURE</button>
+      <button class="case-tab paper-tab" data-page="2" role="tab" type="button">P3 SYSTEM</button>
+    </div>
+  </section>
+
+  <!-- ================= PAPER SIDE UI ================= -->
+  <div class="paper-ui" id="paperUI">
+    <div class="ticket paper-ticket" id="paperTicket">
+      <span class="hole h1"></span><span class="hole h2"></span><span class="hole h3"></span><span class="hole h4"></span>
+      <h2>IJPREMS</h2>
+      <div class="rows">
+        <div>VOL. 04 &middot; ISSUE 10</div>
+        <div>OCTOBER 2024</div>
+        <div>PP. 1254–1257 &middot; IF 7.001</div>
+      </div>
+    </div>
+
+    <div class="desc paper-desc" id="paperDesc">
+      <div class="k">// published research paper</div>
+      <p><strong>ASVAT: Automated Customer Service Automation</strong> — unified AI chatbot, task automation, and product showcasing platform. e-ISSN 2583-1062.</p>
+      <div class="paper-authors">
+        <span>V. D. Bhele</span>
+        <span>S. S. Bhosale</span>
+        <span class="me">T. M. Ghanekar</span>
+        <span>A. G. Jadhav</span>
+        <span>Prof. T. S. Panmand</span>
+      </div>
+      <div class="paper-actions">
+        <button class="desc-action" id="copyDoiBtn" type="button">Copy DOI</button>
+        <a class="desc-action ghost" href="https://www.ijprems.com/uploadedfiles/paper/issue_10_october_2024/36464/final/fin_ijprems1730035201.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
+      </div>
+      <div class="num" id="paperSectionNum">01 / 03</div>
+    </div>
+
+    <button class="nav-case prev paper-prev" id="paperToProjectsBtn" type="button" aria-label="Back to projects">
+      <span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span>
+      <span>projects<br>showcase</span>
+    </button>
+    <button class="nav-case next paper-next" id="paperToCertsBtn" type="button" aria-label="Go to certificates">
+      <span class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      <span>view<br>certs</span>
+    </button>
+  </div>
+
+  <!-- ================= CERTIFICATES HORIZONTAL LOOP STAGE ================= -->
+  <section class="certs-stage" id="certsStage" aria-label="Certificates horizontal scrolling showcase">
+    <div class="certs-head">
+      <div class="certs-eyebrow">// credentials &amp; honors</div>
+      <h2>CERTIFICATES</h2>
+      <p>Continuous horizontal showcase &middot; hover to pause or click any card to inspect</p>
+      <div class="certs-controls">
+        <button class="ctrl-pill" id="certPauseBtn" type="button">Pause Loop</button>
+        <button class="ctrl-pill subtle" id="certBackPaperBtn" type="button">← Research Paper</button>
+        <button class="ctrl-pill subtle" id="certToTopBtn" type="button">↑ Back to Top</button>
+      </div>
+    </div>
+
+    <div class="cert-marquee" id="certMarquee">
+      <div class="cert-track" id="certTrack">
+        <!-- Set 1 -->
+        <div class="cert-set">
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Smart India Hackathon 2025 &mdash; Grand Finale" data-cert-meta="Ministry of Education &middot; AICTE &middot; Dec 2025" data-cert-desc="Grand Finale Participant" data-cert-img="images/cert-sih-2025.webp">
+            <div class="cert-img-wrap"><img src="images/cert-sih-2025.webp" alt="Smart India Hackathon 2025 &mdash; Grand Finale certificate" loading="lazy"><span class="cert-ribbon">FEATURED</span></div>
+            <div class="cert-cap"><small>Ministry of Education &middot; AICTE &middot; Dec 2025</small><h3>Smart India Hackathon 2025 &mdash; Grand Finale</h3><span>Grand Finale Participant</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Byte the Code on Code Tantra" data-cert-meta="Rajarambapu Institute of Technology &middot; RITECH 2K25" data-cert-desc="Competition Winner" data-cert-img="images/certificate-scan-01.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-01.jfif" alt="Byte the Code on Code Tantra certificate" loading="lazy"><span class="cert-ribbon">AWARD</span></div>
+            <div class="cert-cap"><small>Rajarambapu Institute of Technology &middot; RITECH 2K25</small><h3>Byte the Code on Code Tantra</h3><span>Competition Winner</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="ChatGPT &amp; AI Tools Workshop" data-cert-meta="be10x &middot; Issued Sep 30, 2024" data-cert-desc="Workshop Completed" data-cert-img="images/certificate-scan-02.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-02.jfif" alt="ChatGPT &amp; AI Tools Workshop certificate" loading="lazy"><span class="cert-ribbon">AI WORKSHOP</span></div>
+            <div class="cert-cap"><small>be10x &middot; Issued Sep 30, 2024</small><h3>ChatGPT &amp; AI Tools Workshop</h3><span>Workshop Completed</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Machine Learning in Python Internship" data-cert-meta="iBase Electrosoft LLP &middot; Jun&ndash;Jul 2024" data-cert-desc="Machine Learning Developer Intern" data-cert-img="images/certificate-scan-03.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-03.jfif" alt="Machine Learning in Python Internship certificate" loading="lazy"><span class="cert-ribbon">INTERNSHIP</span></div>
+            <div class="cert-cap"><small>iBase Electrosoft LLP &middot; Jun&ndash;Jul 2024</small><h3>Machine Learning in Python Internship</h3><span>Machine Learning Developer Intern</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Oriole Labs Summer Internship" data-cert-meta="Oriole Labs Pvt. Ltd. &middot; Jun&ndash;Jul 2024" data-cert-desc="Digital Marketing Intern" data-cert-img="images/certificate-scan-04.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-04.jfif" alt="Oriole Labs Summer Internship certificate" loading="lazy"><span class="cert-ribbon">INTERNSHIP</span></div>
+            <div class="cert-cap"><small>Oriole Labs Pvt. Ltd. &middot; Jun&ndash;Jul 2024</small><h3>Oriole Labs Summer Internship</h3><span>Digital Marketing Intern</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Android Application Development" data-cert-meta="iBase &middot; Zeal Polytechnic &middot; Feb&ndash;Mar 2024" data-cert-desc="15-day Workshop" data-cert-img="images/certificate-scan-05.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-05.jfif" alt="Android Application Development certificate" loading="lazy"><span class="cert-ribbon">WORKSHOP</span></div>
+            <div class="cert-cap"><small>iBase &middot; Zeal Polytechnic &middot; Feb&ndash;Mar 2024</small><h3>Android Application Development</h3><span>15-day Workshop</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Java Programming" data-cert-meta="Sofcon Training &middot; Sep&ndash;Nov 2023" data-cert-desc="Technical Training Program" data-cert-img="images/certificate-scan-06.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-06.jfif" alt="Java Programming certificate" loading="lazy"><span class="cert-ribbon">TRAINING</span></div>
+            <div class="cert-cap"><small>Sofcon Training &middot; Sep&ndash;Nov 2023</small><h3>Java Programming</h3><span>Technical Training Program</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Deloitte Cyber Job Simulation" data-cert-meta="Forage &middot; Oct 22, 2025" data-cert-desc="Cybersecurity Job Simulation" data-cert-img="images/completion-certificate-01.jpg" data-cert-file="images/completion-certificate-01.pdf">
+            <div class="cert-img-wrap"><img src="images/completion-certificate-01.jpg" alt="Deloitte Cyber Job Simulation certificate" loading="lazy"><span class="cert-ribbon">FORAGE</span></div>
+            <div class="cert-cap"><small>Forage &middot; Oct 22, 2025</small><h3>Deloitte Cyber Job Simulation</h3><span>Cybersecurity Job Simulation</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="0" data-cert-title="Cybersecurity Job Simulation" data-cert-meta="Forage &middot; Oct 29, 2025" data-cert-desc="Phishing Simulation &amp; Results" data-cert-img="images/completion-certificate-02.jpg" data-cert-file="images/completion-certificate-02.pdf">
+            <div class="cert-img-wrap"><img src="images/completion-certificate-02.jpg" alt="Cybersecurity Job Simulation certificate" loading="lazy"><span class="cert-ribbon">FORAGE</span></div>
+            <div class="cert-cap"><small>Forage &middot; Oct 29, 2025</small><h3>Cybersecurity Job Simulation</h3><span>Phishing Simulation &amp; Results</span></div>
+          </article>
+          <article class="cert-card has-photo database-card" role="button" tabindex="0" data-cert-title="Database &amp; SQL Skills" data-cert-meta="SQL &middot; DBMS &middot; Data Management" data-cert-desc="Database foundations covering relational data, SQL queries, and DBMS concepts.">
+            <div class="cert-img-wrap db-cert-visual" aria-hidden="true"><span class="db-stack"><i></i><i></i><i></i></span><span class="cert-ribbon">SKILL</span></div>
+            <div class="cert-cap"><small>SQL &middot; DBMS &middot; Data Management</small><h3>Database &amp; SQL</h3><span>Relational Data &amp; Querying</span></div>
+          </article>
+        </div>
+
+        <!-- Set 2 keeps the marquee seamless -->
+        <div class="cert-set" aria-hidden="true">
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Smart India Hackathon 2025 &mdash; Grand Finale" data-cert-meta="Ministry of Education &middot; AICTE &middot; Dec 2025" data-cert-desc="Grand Finale Participant" data-cert-img="images/cert-sih-2025.webp">
+            <div class="cert-img-wrap"><img src="images/cert-sih-2025.webp" alt="Smart India Hackathon 2025 &mdash; Grand Finale certificate" loading="lazy"><span class="cert-ribbon">FEATURED</span></div>
+            <div class="cert-cap"><small>Ministry of Education &middot; AICTE &middot; Dec 2025</small><h3>Smart India Hackathon 2025 &mdash; Grand Finale</h3><span>Grand Finale Participant</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Byte the Code on Code Tantra" data-cert-meta="Rajarambapu Institute of Technology &middot; RITECH 2K25" data-cert-desc="Competition Winner" data-cert-img="images/certificate-scan-01.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-01.jfif" alt="Byte the Code on Code Tantra certificate" loading="lazy"><span class="cert-ribbon">AWARD</span></div>
+            <div class="cert-cap"><small>Rajarambapu Institute of Technology &middot; RITECH 2K25</small><h3>Byte the Code on Code Tantra</h3><span>Competition Winner</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="ChatGPT &amp; AI Tools Workshop" data-cert-meta="be10x &middot; Issued Sep 30, 2024" data-cert-desc="Workshop Completed" data-cert-img="images/certificate-scan-02.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-02.jfif" alt="ChatGPT &amp; AI Tools Workshop certificate" loading="lazy"><span class="cert-ribbon">AI WORKSHOP</span></div>
+            <div class="cert-cap"><small>be10x &middot; Issued Sep 30, 2024</small><h3>ChatGPT &amp; AI Tools Workshop</h3><span>Workshop Completed</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Machine Learning in Python Internship" data-cert-meta="iBase Electrosoft LLP &middot; Jun&ndash;Jul 2024" data-cert-desc="Machine Learning Developer Intern" data-cert-img="images/certificate-scan-03.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-03.jfif" alt="Machine Learning in Python Internship certificate" loading="lazy"><span class="cert-ribbon">INTERNSHIP</span></div>
+            <div class="cert-cap"><small>iBase Electrosoft LLP &middot; Jun&ndash;Jul 2024</small><h3>Machine Learning in Python Internship</h3><span>Machine Learning Developer Intern</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Oriole Labs Summer Internship" data-cert-meta="Oriole Labs Pvt. Ltd. &middot; Jun&ndash;Jul 2024" data-cert-desc="Digital Marketing Intern" data-cert-img="images/certificate-scan-04.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-04.jfif" alt="Oriole Labs Summer Internship certificate" loading="lazy"><span class="cert-ribbon">INTERNSHIP</span></div>
+            <div class="cert-cap"><small>Oriole Labs Pvt. Ltd. &middot; Jun&ndash;Jul 2024</small><h3>Oriole Labs Summer Internship</h3><span>Digital Marketing Intern</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Android Application Development" data-cert-meta="iBase &middot; Zeal Polytechnic &middot; Feb&ndash;Mar 2024" data-cert-desc="15-day Workshop" data-cert-img="images/certificate-scan-05.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-05.jfif" alt="Android Application Development certificate" loading="lazy"><span class="cert-ribbon">WORKSHOP</span></div>
+            <div class="cert-cap"><small>iBase &middot; Zeal Polytechnic &middot; Feb&ndash;Mar 2024</small><h3>Android Application Development</h3><span>15-day Workshop</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Java Programming" data-cert-meta="Sofcon Training &middot; Sep&ndash;Nov 2023" data-cert-desc="Technical Training Program" data-cert-img="images/certificate-scan-06.jfif">
+            <div class="cert-img-wrap"><img src="images/certificate-scan-06.jfif" alt="Java Programming certificate" loading="lazy"><span class="cert-ribbon">TRAINING</span></div>
+            <div class="cert-cap"><small>Sofcon Training &middot; Sep&ndash;Nov 2023</small><h3>Java Programming</h3><span>Technical Training Program</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Deloitte Cyber Job Simulation" data-cert-meta="Forage &middot; Oct 22, 2025" data-cert-desc="Cybersecurity Job Simulation" data-cert-img="images/completion-certificate-01.jpg" data-cert-file="images/completion-certificate-01.pdf">
+            <div class="cert-img-wrap"><img src="images/completion-certificate-01.jpg" alt="Deloitte Cyber Job Simulation certificate" loading="lazy"><span class="cert-ribbon">FORAGE</span></div>
+            <div class="cert-cap"><small>Forage &middot; Oct 22, 2025</small><h3>Deloitte Cyber Job Simulation</h3><span>Cybersecurity Job Simulation</span></div>
+          </article>
+          <article class="cert-card has-photo" role="button" tabindex="-1" data-cert-title="Cybersecurity Job Simulation" data-cert-meta="Forage &middot; Oct 29, 2025" data-cert-desc="Phishing Simulation &amp; Results" data-cert-img="images/completion-certificate-02.jpg" data-cert-file="images/completion-certificate-02.pdf">
+            <div class="cert-img-wrap"><img src="images/completion-certificate-02.jpg" alt="Cybersecurity Job Simulation certificate" loading="lazy"><span class="cert-ribbon">FORAGE</span></div>
+            <div class="cert-cap"><small>Forage &middot; Oct 29, 2025</small><h3>Cybersecurity Job Simulation</h3><span>Phishing Simulation &amp; Results</span></div>
+          </article>
+          <article class="cert-card has-photo database-card" role="button" tabindex="-1" data-cert-title="Database &amp; SQL Skills" data-cert-meta="SQL &middot; DBMS &middot; Data Management" data-cert-desc="Database foundations covering relational data, SQL queries, and DBMS concepts.">
+            <div class="cert-img-wrap db-cert-visual" aria-hidden="true"><span class="db-stack"><i></i><i></i><i></i></span><span class="cert-ribbon">SKILL</span></div>
+            <div class="cert-cap"><small>SQL &middot; DBMS &middot; Data Management</small><h3>Database &amp; SQL</h3><span>Relational Data &amp; Querying</span></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MODAL: PROFILE (ABOUT / EXP / EDU / ACHIEVEMENTS) ================= -->
+  <div class="modal-overlay" id="modalProfile" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+    <div class="sheet">
+      <span class="sheet-hole sh1"></span><span class="sheet-hole sh2"></span>
+      <button class="sheet-close" data-close type="button" aria-label="Close profile">×</button>
+      <div class="sheet-eyebrow">Tanmay Ghanekar &middot; Pune, Maharashtra</div>
+      <h2 id="profileTitle">PROFILE &amp; JOURNEY</h2>
+      <p class="sheet-lead">
+        Enthusiastic and hardworking individual with strong problem-solving, communication, and teamwork skills. Quick learner with the ability to adapt to new technologies and challenges. Passionate about continuous learning and committed to contributing effectively to organizational success while growing professionally and personally.
+      </p>
+
+      <div class="achieve-grid">
+        <div class="achieve-card">
+          <div class="ac-tag">Key Achievement</div>
+          <h4>Smart India Hackathon 2025 — Grand Finale Participant</h4>
+          <p>Selected among thousands of teams across India to participate in the Grand Finale of one of the country's largest innovation competitions.</p>
+        </div>
+        <div class="achieve-card">
+          <div class="ac-tag">Key Achievement</div>
+          <h4>Winner — Byte the Code Competition</h4>
+          <p>Secured first place through strong debugging, logical thinking, and problem-solving abilities while solving coding challenges under time constraints.</p>
+        </div>
+      </div>
+
+      <div class="sheet-grid">
+        <div class="sheet-section">
+          <h3>Experience</h3>
+          <div class="timeline-item">
+            <div class="timeline-meta">01/2026 – 02/2026 &middot; Pune, Maharashtra</div>
+            <h4>Transform Shine</h4>
+            <div class="timeline-sub">Internship Trainee</div>
+            <p>Participated in training sessions and project activities, worked on task management and project execution, and collaborated with team members to complete tasks on time while enhancing leadership and problem-solving abilities.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">06/2024 – 07/2024 &middot; Pune, Maharashtra</div>
+            <h4>Oriole Labs</h4>
+            <div class="timeline-sub">Internship Trainee</div>
+            <p>Assisted in digital marketing campaigns and promotional activities, worked on flagship product research and analysis, and contributed to content creation and engagement strategies while improving communication and teamwork skills.</p>
+          </div>
+        </div>
+
+        <div class="sheet-section">
+          <h3>Education</h3>
+          <div class="timeline-item">
+            <div class="timeline-meta">2025 – 2028 &middot; Pune</div>
+            <h4>Bachelor of Technology (B.Tech) in Information Technology</h4>
+            <div class="timeline-sub">Zeal College of Engineering &amp; Research &middot; 2nd Year</div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-meta">2022 – 2025 &middot; Pune</div>
+            <h4>Diploma in Computer Engineering</h4>
+            <div class="timeline-sub">Zeal College of Polytechnic</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: RESUME (SKILLS / CERTS / PUBLICATION) ================= -->
+  <div class="modal-overlay" id="modalResume" role="dialog" aria-modal="true" aria-labelledby="resumeTitle">
+    <div class="sheet">
+      <span class="sheet-hole sh1"></span><span class="sheet-hole sh2"></span>
+      <button class="sheet-close" data-close type="button" aria-label="Close resume">×</button>
+      <div class="sheet-eyebrow">Technical Stack &amp; Credentials</div>
+      <h2 id="resumeTitle">RESUME SNAPSHOT</h2>
+
+      <div class="sheet-grid">
+        <div class="sheet-section">
+          <h3>Technical Skills</h3>
+          <div class="skill-group">
+            <strong>Programming Languages</strong>
+            <div class="skill-chips">
+              <span class="skill-chip">C</span><span class="skill-chip">C++</span><span class="skill-chip">Java</span><span class="skill-chip">Python</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <strong>Web Technologies</strong>
+            <div class="skill-chips">
+              <span class="skill-chip">HTML</span><span class="skill-chip">CSS</span><span class="skill-chip">JavaScript</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <strong>Database</strong>
+            <div class="skill-chips">
+              <span class="skill-chip">SQL</span><span class="skill-chip">DBMS</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <strong>Technologies</strong>
+            <div class="skill-chips">
+              <span class="skill-chip">Machine Learning</span><span class="skill-chip">Sentiment Analysis</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <strong>Tools &amp; Platforms</strong>
+            <div class="skill-chips">
+              <span class="skill-chip">VS Code</span><span class="skill-chip">Firebase</span><span class="skill-chip">Supabase</span><span class="skill-chip">Flutter</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sheet-section">
+          <h3>Certifications</h3>
+          <ul class="cert-list">
+            <li>Java Programming ? Sofcon Training</li>
+            <li>ChatGPT &amp; AI Tools Workshop ? be10x</li>
+            <li>Machine Learning Developer Internship ? iBase</li>
+            <li>Android Application Development ? iBase &amp; Zeal Polytechnic</li>
+            <li>Cyber Job Simulation &mdash; Deloitte via Forage</li>
+            <li>Cybersecurity Job Simulation &mdash; Forage</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sheet-section">
+        <h3>Publications</h3>
+        <div class="pub-box">
+          <div class="pub-k">International Journal of Progressive Research in Engineering Management and Science (IJPREMS) &middot; 10/2024</div>
+          <h4>ASVAT: Automated Customer Service Automation</h4>
+          <p>The paper proposes an AI-driven customer service platform that integrates communication, task management, and product showcasing into a single system, focusing on improving operational efficiency and enhancing customer satisfaction through intelligent automation.</p>
+          <a href="https://www.ijprems.com/uploadedfiles/paper/issue_10_october_2024/36464/final/fin_ijprems1730035201.pdf" target="_blank" rel="noopener noreferrer">Open Published Paper (PDF) ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: CONTACT ================= -->
+  <div class="modal-overlay" id="modalContact" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <div class="sheet">
+      <span class="sheet-hole sh1"></span><span class="sheet-hole sh2"></span>
+      <button class="sheet-close" data-close type="button" aria-label="Close contact">×</button>
+      <div class="sheet-eyebrow">Open to Internships &amp; Collaborations</div>
+      <h2 id="contactTitle">LET'S CONNECT</h2>
+
+      <div class="sheet-grid">
+        <div class="sheet-section">
+          <h3>Direct Details</h3>
+          <div class="contact-row">
+            <div>
+              <small>Email</small>
+              <a href="mailto:tanmayghanekar28@gmail.com">tanmayghanekar28@gmail.com</a>
+            </div>
+            <button class="copy-btn" data-copy="tanmayghanekar28@gmail.com" type="button">Copy</button>
+          </div>
+          <div class="contact-row">
+            <div>
+              <small>Phone</small>
+              <a href="tel:+917218061868">+91 72180 61868</a>
+            </div>
+            <button class="copy-btn" data-copy="+91 72180 61868" type="button">Copy</button>
+          </div>
+          <div class="contact-row">
+            <div>
+              <small>LinkedIn</small>
+              <a href="https://www.linkedin.com/in/tanmay-ghanekar-6886022b5" target="_blank" rel="noopener noreferrer">linkedin.com/in/tanmay-ghanekar-6886022b5 ↗</a>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div>
+              <small>Location</small>
+              <span class="val">Pune, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sheet-section">
+          <h3>Send a Quick Note</h3>
+          <form class="contact-form" id="contactForm">
+            <label>Your Name
+              <input id="cName" type="text" placeholder="Jane Doe" required>
+            </label>
+            <label>Subject
+              <input id="cSubject" type="text" placeholder="Internship opportunity / Project collaboration" required>
+            </label>
+            <label>Message
+              <textarea id="cMsg" rows="3" placeholder="Hi Tanmay, I saw your laptop portfolio..." required></textarea>
+            </label>
+            <button type="submit">Compose Email ↗</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX (PAPER PAGES & CERTIFICATES) ================= -->
+  <div class="modal-overlay lightbox-overlay" id="mediaLightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+    <div class="lb-sheet">
+      <button class="sheet-close" id="lbClose" type="button" aria-label="Close preview">×</button>
+      <div class="lb-head">
+        <div>
+          <div class="lb-meta" id="lbMeta"></div>
+          <h3 id="lbTitle"></h3>
+        </div>
+        <div class="lb-nav" id="lbNav">
+          <button class="pt-btn" id="lbPrev" type="button" aria-label="Previous page">‹ Prev</button>
+          <span class="pt-count" id="lbCount">1 / 3</span>
+          <button class="pt-btn" id="lbNext" type="button" aria-label="Next page">Next ›</button>
+        </div>
+      </div>
+      <div class="lb-body" id="lbBody">
+        <img id="lbImg" src="" alt="">
+        <p id="lbDesc"></p>
+        <a class="lb-file-link hidden" id="lbFileLink" target="_blank" rel="noopener noreferrer">Open original PDF ?</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
